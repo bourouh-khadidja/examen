@@ -1,0 +1,7 @@
+# À compléter avant le premier commit.
+
+INTERNAL_NOTE.txt
+.DS_Store
+Thumbs.db
+__pycache__/
+*.tmp
