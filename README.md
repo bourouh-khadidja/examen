@@ -107,7 +107,7 @@ Notre analyse indépendante met en évidence une diminution du marquage EpCAM ap
 
 | Membre | Contribution à valider |
 | --- | --- |
-| Etudiant1 | Réalisation complète de l'analyse sous Fiji/ImageJ (IHC), du contrôle qualité des données (`measurements_raw.csv`), du nettoyage, des calculs comparatifs |
+| Etudiant1 | Analyse des 9 images IHC, quantification de la surface marquée, définition des paramètres de mesure et validation de la méthode de quantification par Fiji/ImageJ. |
 | Etudiant2 | Analyse des images d’immunofluorescence, quantification de l’intensité du signal EpCAM , évaluation de la viabilité cellulaire et validation de la fiabilité des méthodes de mesure.
 | Etudiant3 | Analyse Python, contrôle qualité, comparaison des données et graphiques |
 | Etudiant4 | Réalisation des commits et du dépôt dans Git et GitHub, création du fichier `README.md` et soumission |
