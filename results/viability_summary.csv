@@ -1,0 +1,7 @@
+lab,condition,dead_count,live_count,viability_pct
+Independent,After,27.0,28.0,50.90909090909091
+Independent,Before,5.0,52.0,91.22807017543859
+Northbridge,After,29.0,29.0,50.0
+Northbridge,Before,6.0,37.0,86.04651162790698
+Westhaven,After,27.0,28.0,50.90909090909091
+Westhaven,Before,5.0,52.0,91.22807017543859
